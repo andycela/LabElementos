@@ -26,5 +26,5 @@ Este repositorio contiene todas las prácticas, retos y evidencias desarrolladas
 | 09 | Comunicación UART | Python | [Ver Sesión 9](https://github.com/andycela/LabElementos/tree/main/Sesion_09_Comunicacion_UART) |
 | — | Examen 1 | Python | [Ver Examen 1](https://github.com/andycela/LabElementos/tree/main/Examen1) |
 | — | Examen 2 | Python | [Ver Examen 2](https://github.com/andycela/LabElementos/tree/main/Examen_02) |
-| — | Proyecto final | Python | [Ver Proyecto final ] (https://github.com/andycela/LabElementos/tree/main/Proyecto%20final)|
+| — | Proyecto final | Python | [Ver Proyecto final](https://github.com/andycela/LabElementos/tree/main/Proyecto%20final)|
 > **Nota:** Haz clic en los enlaces de la tabla para ver el código, diagramas y videos de cada práctica.
